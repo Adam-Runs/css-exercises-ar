@@ -1,1 +1,18 @@
 /* Add CSS Styling */
+.odd {
+  background-color: #db7093;
+  font-family: Verdana, DejaVu Sans, sans-serif;
+
+}
+#da {
+  color: #0000ff;
+  font-size: 36px;
+}
+.odd.nope {
+  font-size: 24px;
+}
+#ha {
+  background-color: hsl(120, 73%, 75%);
+  font-size: 24px;
+  font-weight: bold;
+}
